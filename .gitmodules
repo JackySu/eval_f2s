@@ -1,0 +1,3 @@
+[submodule "xjb"]
+	path = xjb
+	url = https://github.com/xjb714/xjb.git
